@@ -1,0 +1,60 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-lab-bg: #0B1320;
+  --color-lab-surface: #111C2E;
+  --color-lab-card: #16243A;
+  --color-lab-border: #253957;
+  --color-lab-ink: #F4F8FB;
+  --color-lab-muted: #A4B8D3;
+  --color-glacier: #22D3EE;
+  --color-glacier-dark: #083344;
+
+  --font-tech-display: "Space Grotesk", sans-serif;
+  --font-tech-body: "Ubuntu", sans-serif;
+  --font-tech-mono: "Space Mono", monospace;
+}
+
+@layer base {
+  html {
+    background-color: #0B1320;
+    color: #F4F8FB;
+    scroll-padding-top: 5.5rem;
+  }
+
+  body {
+    font-family: "Ubuntu", sans-serif;
+    background-color: #0B1320;
+    color: #F4F8FB;
+    overflow-x: hidden;
+  }
+
+  details > summary::-webkit-details-marker {
+    display: none;
+  }
+}
+
+.reveal-section {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 500ms ease-out, transform 500ms ease-out;
+}
+
+.reveal-section.is-pending {
+  opacity: 0;
+  transform: translateY(16px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .reveal-section,
+  .reveal-section.is-pending {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

@@ -1,0 +1,409 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LUMORA — Clinical Dark Lab | REVEAL YOUR GLOW</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'lab-bg': '#0B1320',
+            'lab-surface': '#111C2E',
+            'lab-card': '#16243A',
+            'lab-border': '#253957',
+            'lab-ink': '#F4F8FB',
+            'lab-muted': '#A4B8D3',
+            'glacier': '#22D3EE',
+            'glacier-dark': '#083344',
+          },
+          fontFamily: {
+            'tech-display': ['"Space Grotesk"', 'sans-serif'],
+            'tech-body': ['"Ubuntu"', 'sans-serif'],
+            'tech-mono': ['"Space Mono"', 'monospace'],
+          },
+        }
+      }
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; overflow: hidden; white-space: nowrap; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    .reveal-section { opacity: 1; transform: translateY(0); transition: opacity 500ms ease-out, transform 500ms ease-out; }
+    .reveal-section.is-pending { opacity: 0; transform: translateY(16px); }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .reveal-section, .reveal-section.is-pending { opacity: 1; transform: none; transition: none; }
+    }
+  </style>
+</head>
+<body class="bg-lab-bg text-lab-ink font-tech-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Clinical Dark Header -->
+    <header class="sticky top-0 z-50 bg-lab-bg/95 border-b border-lab-border">
+      <div class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between gap-6">
+        <a href="#hero" class="flex items-center gap-2.5">
+          <span class="w-8 h-8 rounded-lg bg-glacier text-glacier-dark flex items-center justify-center font-tech-mono font-bold text-sm">L</span>
+          <span class="font-tech-display text-xl font-bold tracking-wider">LUMORA</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-7">
+          <a href="#why-lumora" class="text-sm text-lab-muted hover:text-glacier transition-colors">Why LUMORA</a>
+          <a href="#benefits" class="text-sm text-lab-muted hover:text-glacier transition-colors">Benefits</a>
+          <a href="#ingredients" class="text-sm text-lab-muted hover:text-glacier transition-colors">Actives</a>
+          <a href="#how-it-works" class="text-sm text-lab-muted hover:text-glacier transition-colors">Protocol</a>
+          <a href="#reviews" class="text-sm text-lab-muted hover:text-glacier transition-colors">Reviews</a>
+          <a href="#faq" class="text-sm text-lab-muted hover:text-glacier transition-colors">FAQ</a>
+        </nav>
+
+        <a href="#contact" class="rounded-lg bg-lab-card border border-lab-border px-4 py-2 text-sm font-medium text-glacier hover:bg-glacier hover:text-glacier-dark transition-colors">
+          Contact Lab
+        </a>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- 1. High-Contrast Split Hero with Clinical Metrics -->
+      <section id="hero" class="py-16 md:py-24 px-6 border-b border-lab-border">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <div class="lg:col-span-6 flex flex-col items-start gap-6">
+            <span class="font-tech-mono text-xs uppercase tracking-widest text-glacier bg-glacier-dark/60 border border-glacier/30 px-3 py-1.5 rounded-md">
+              FORMULA 01 // UNISEX FACE WASH
+            </span>
+            <h1 class="font-tech-display text-5xl md:text-6xl font-bold tracking-tight text-lab-ink text-balance leading-none">
+              REVEAL YOUR GLOW
+            </h1>
+            <p class="font-tech-display text-xl text-glacier">
+              Healthy Skin Starts Here.
+            </p>
+            <p class="text-base text-lab-muted max-w-prose text-pretty">
+              Precision daily cleansing engineered for men and women aged 15–30. Clears urban particulate matter, regulates excess oil, and fortifies your moisture barrier.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <a href="#why-lumora" class="inline-flex items-center gap-2 rounded-lg bg-glacier text-glacier-dark px-7 py-3.5 font-tech-display text-sm font-bold uppercase tracking-wider hover:-translate-y-0.5 transition-transform">
+                <span>DISCOVER LUMORA</span>
+                <span class="material-symbols-outlined" style="font-size: 18px;" aria-hidden="true">arrow_forward</span>
+              </a>
+              <span class="font-tech-mono text-sm text-lab-muted border border-lab-border px-4 py-3 rounded-lg tabular-nums">
+                ₹400 – ₹800
+              </span>
+            </div>
+
+            <div class="grid grid-cols-3 gap-4 w-full pt-4 border-t border-lab-border">
+              <div>
+                <p class="font-tech-mono text-xl font-bold text-glacier tabular-nums">pH 5.5</p>
+                <p class="text-xs text-lab-muted mt-0.5">Barrier Balanced</p>
+              </div>
+              <div>
+                <p class="font-tech-mono text-xl font-bold text-lab-ink tabular-nums">0%</p>
+                <p class="text-xs text-lab-muted mt-0.5">Sulfates &amp; Parabens</p>
+              </div>
+              <div>
+                <p class="font-tech-mono text-xl font-bold text-lab-ink tabular-nums">30s</p>
+                <p class="text-xs text-lab-muted mt-0.5">Daily Protocol</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6">
+            <div class="rounded-2xl overflow-hidden border border-lab-border bg-lab-surface">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAD1Vm1RKkBi_Uu2zFEDd7F6Z7qmtZNdhTZgWRXnlcqQxiFYJsmAEdXGX-OfUr7xLvBkh0D4-vFC-lIJrxLbeltyjE4mgHgII0PxiDMF5eblmX7Hna4uCRCK5JDJfjtg7f1ln6N_kQ63QxHdjF_DKRnhse_K1sieL4lndCNYcdeVgwYReB8hHbxuIyOEekMi5_nj_O5l8LCocjAHWyO8CwXpfzcCBVpIjo3TKEWzyuPKh__IYntcky0ltny" alt="LUMORA dark matte and cyan face wash tube on wet dark slate" class="w-full h-96 md:h-[460px] object-cover" data-stitch-original-src="bd5e6b08dc35e95e===../../images/hero_variant_dark.jpg">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Why LUMORA -->
+      <section id="why-lumora" class="reveal-section bg-lab-surface py-20 px-6 border-b border-lab-border">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <div class="lg:col-span-5">
+            <div class="rounded-2xl overflow-hidden border border-lab-border">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCM_h2cAbphzIM1OIP92a2MVi-TEfdmGr9eGGbUN1WRXg56iOPSLgD9UiK9bYG3weXA3X_BlEJaXMOOOs4uBEXdt3EVGb_Sos9CmI7Lk8pSOTrLes41JeIffou7EBZI7egEhE97GbxE6_dvh4AHSAOS2yFGEsh-mi5U4rddk78PN8M8DPFqwiimyOgRJsjT1Ex0uzg16vb7U15Fyx1xoz2FSqzS8fbR2HlI0ZZluykAHz_2NX3NSBOg27Tl040" alt="Crystal-clear aqua cleanser foam" class="w-full h-80 object-cover" data-stitch-original-src="217614005d397358===../../images/why_lumora_texture.jpg">
+            </div>
+          </div>
+          <div class="lg:col-span-7 flex flex-col gap-6">
+            <span class="font-tech-mono text-xs uppercase tracking-widest text-glacier">WHY LUMORA</span>
+            <h2 class="font-tech-display text-3xl md:text-4xl font-bold text-balance">
+              Engineered for high-humidity cities and active routines.
+            </h2>
+            <p class="text-base text-lab-muted text-pretty">
+              Traditional cleansers over-strip sebum, triggering rebound oiliness. LUMORA targets pore-level debris and urban pollution while preserving natural hydration—designed equally for men and women aged 15–30.
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="bg-lab-card border border-lab-border rounded-xl p-5">
+                <p class="font-tech-display font-bold text-lab-ink">Dermatologist Validated</p>
+                <p class="text-sm text-lab-muted mt-1">Clinically tested for acne-prone and sensitive skin.</p>
+              </div>
+              <div class="bg-lab-card border border-lab-border rounded-xl p-5">
+                <p class="font-tech-display font-bold text-lab-ink">Accessible Pricing</p>
+                <p class="text-sm text-lab-muted mt-1">Lab-grade formulation between ₹400 and ₹800.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Benefits — Bento Grid -->
+      <section id="benefits" class="reveal-section py-20 px-6">
+        <div class="max-w-6xl mx-auto flex flex-col gap-12">
+          <div class="flex flex-col gap-2">
+            <span class="font-tech-mono text-xs uppercase tracking-widest text-glacier">CORE EFFICACY</span>
+            <h2 class="font-tech-display text-3xl md:text-4xl font-bold">Six targeted actions in one cleanser.</h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-5 items-stretch">
+            <article class="bg-lab-card border border-lab-border rounded-xl p-6 hover:border-glacier/60 transition-colors flex flex-col gap-3 h-full">
+              <span class="material-symbols-outlined text-glacier" style="font-size: 26px;" aria-hidden="true">opacity</span>
+              <h3 class="font-tech-display text-xl font-bold">Oil Control</h3>
+              <p class="text-sm text-lab-muted">Balances excess sebum across the T-zone for a clean matte finish.</p>
+            </article>
+
+            <article class="bg-lab-card border border-lab-border rounded-xl p-6 hover:border-glacier/60 transition-colors flex flex-col gap-3 h-full">
+              <span class="material-symbols-outlined text-glacier" style="font-size: 26px;" aria-hidden="true">water_drop</span>
+              <h3 class="font-tech-display text-xl font-bold">Hydration</h3>
+              <p class="text-sm text-lab-muted">Multi-weight humectants prevent post-wash tightness.</p>
+            </article>
+
+            <article class="bg-lab-card border border-lab-border rounded-xl p-6 hover:border-glacier/60 transition-colors flex flex-col gap-3 h-full">
+              <span class="material-symbols-outlined text-glacier" style="font-size: 26px;" aria-hidden="true">wb_sunny</span>
+              <h3 class="font-tech-display text-xl font-bold">Brightening</h3>
+              <p class="text-sm text-lab-muted">Removes dulling dead cells for visibly clearer tone.</p>
+            </article>
+
+            <article class="bg-lab-card border border-lab-border rounded-xl p-6 hover:border-glacier/60 transition-colors flex flex-col gap-3 h-full">
+              <span class="material-symbols-outlined text-glacier" style="font-size: 26px;" aria-hidden="true">health_and_safety</span>
+              <h3 class="font-tech-display text-xl font-bold">Acne Defense</h3>
+              <p class="text-sm text-lab-muted">Decongests pores and calms breakout-prone zones.</p>
+            </article>
+
+            <article class="bg-lab-card border border-lab-border rounded-xl p-6 hover:border-glacier/60 transition-colors flex flex-col gap-3 h-full">
+              <span class="material-symbols-outlined text-glacier" style="font-size: 26px;" aria-hidden="true">clean_hands</span>
+              <h3 class="font-tech-display text-xl font-bold">Deep Cleansing</h3>
+              <p class="text-sm text-lab-muted">Lifts sunscreen, sweat, and fine grime without friction.</p>
+            </article>
+
+            <article class="bg-lab-card border border-lab-border rounded-xl p-6 hover:border-glacier/60 transition-colors flex flex-col gap-3 h-full">
+              <span class="material-symbols-outlined text-glacier" style="font-size: 26px;" aria-hidden="true">shield</span>
+              <h3 class="font-tech-display text-xl font-bold">Pollution Protection</h3>
+              <p class="text-sm text-lab-muted">Antioxidant defense against PM2.5 urban stressors.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Key Ingredients -->
+      <section id="ingredients" class="reveal-section bg-lab-surface py-20 px-6 border-y border-lab-border">
+        <div class="max-w-6xl mx-auto flex flex-col gap-10">
+          <div>
+            <span class="font-tech-mono text-xs uppercase tracking-widest text-glacier">ACTIVE LAB</span>
+            <h2 class="font-tech-display text-3xl md:text-4xl font-bold mt-2">Four proven actives, zero filler.</h2>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            <article class="bg-lab-bg border border-lab-border rounded-xl p-6 flex flex-col gap-2">
+              <span class="font-tech-mono text-xs text-glacier">2.0% CONC.</span>
+              <h3 class="font-tech-display text-lg font-bold">Niacinamide</h3>
+              <p class="text-sm text-lab-muted">Regulates oil and refines visible pores.</p>
+            </article>
+            <article class="bg-lab-bg border border-lab-border rounded-xl p-6 flex flex-col gap-2">
+              <span class="font-tech-mono text-xs text-glacier">0.5% BHA</span>
+              <h3 class="font-tech-display text-lg font-bold">Salicylic Acid</h3>
+              <p class="text-sm text-lab-muted">Oil-soluble pore clarifier for acne defense.</p>
+            </article>
+            <article class="bg-lab-bg border border-lab-border rounded-xl p-6 flex flex-col gap-2">
+              <span class="font-tech-mono text-xs text-glacier">HYDRO-COMPLEX</span>
+              <h3 class="font-tech-display text-lg font-bold">Hyaluronic Acid</h3>
+              <p class="text-sm text-lab-muted">Maintains cellular hydration post-rinse.</p>
+            </article>
+            <article class="bg-lab-bg border border-lab-border rounded-xl p-6 flex flex-col gap-2">
+              <span class="font-tech-mono text-xs text-glacier">POLYPHENOLS</span>
+              <h3 class="font-tech-display text-lg font-bold">Green Tea Extract</h3>
+              <p class="text-sm text-lab-muted">Neutralizes pollution-induced oxidative stress.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. How It Works — Vertical Lab Protocol -->
+      <section id="how-it-works" class="reveal-section py-20 px-6">
+        <div class="max-w-4xl mx-auto flex flex-col gap-10">
+          <div>
+            <span class="font-tech-mono text-xs uppercase tracking-widest text-glacier">HOW IT WORKS</span>
+            <h2 class="font-tech-display text-3xl md:text-4xl font-bold mt-2">Daily AM / PM Protocol</h2>
+          </div>
+
+          <div class="flex flex-col gap-4">
+            <div class="flex items-start gap-5 bg-lab-card border border-lab-border rounded-xl p-6">
+              <span class="font-tech-mono text-lg font-bold text-glacier">01</span>
+              <div>
+                <h3 class="font-tech-display text-lg font-bold">Activate with Water</h3>
+                <p class="text-sm text-lab-muted mt-1">Wet face and work a coin-sized drop into an even micro-foam.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-5 bg-lab-card border border-lab-border rounded-xl p-6">
+              <span class="font-tech-mono text-lg font-bold text-glacier">02</span>
+              <div>
+                <h3 class="font-tech-display text-lg font-bold">30-Second Cleanse</h3>
+                <p class="text-sm text-lab-muted mt-1">Massage gently over T-zone and jawline so actives bind to oil and pollutants.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-5 bg-lab-card border border-lab-border rounded-xl p-6">
+              <span class="font-tech-mono text-lg font-bold text-glacier">03</span>
+              <div>
+                <h3 class="font-tech-display text-lg font-bold">Rinse &amp; Reveal Glow</h3>
+                <p class="text-sm text-lab-muted mt-1">Rinse thoroughly and pat dry for a balanced, hydrated finish.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Customer Reviews -->
+      <section id="reviews" class="reveal-section bg-lab-surface py-20 px-6 border-y border-lab-border">
+        <div class="max-w-6xl mx-auto flex flex-col gap-10">
+          <div>
+            <span class="font-tech-mono text-xs uppercase tracking-widest text-glacier">VERIFIED FEEDBACK</span>
+            <h2 class="font-tech-display text-3xl md:text-4xl font-bold mt-2">Results from real routines.</h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+            <article class="bg-lab-card border border-lab-border rounded-xl p-6 flex flex-col justify-between gap-6 h-full">
+              <p class="text-sm text-lab-ink leading-relaxed">&#34;Zero tightness after washing, and my afternoon shine dropped dramatically in two weeks.&#34;</p>
+              <div class="flex items-center gap-3 pt-3 border-t border-lab-border">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBrJWKosUtARQhnmO0XvfPVo7qFDNJbZl_vCd8j-b47aJuqV0C-gvqMyxmXrHXwR-qhfr5OH9iMbKPIFNlkfIyxDfKkrKCXlA3U7gDJOfOa1Fb08bedEs8yYq7FvYwipCpB1ItNmNbxhFgezCv73t5qGGRQtwduW8-o6IILATMbPl-jLmDDujBRqFYBEW9glCd_o7A4LX-IAVRYC62W3xvU9hdztaBnDnwD_GOoyNmf_jlIm9A9Xw" alt="Rohan S." class="w-10 h-10 rounded-full object-cover" data-stitch-original-src="f23c96f82c345ee7===../../images/avatar_rohan.jpg">
+                <div>
+                  <p class="text-sm font-bold">Rohan S., 23</p>
+                  <p class="font-tech-mono text-xs text-lab-muted">Bengaluru</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="bg-lab-card border border-lab-border rounded-xl p-6 flex flex-col justify-between gap-6 h-full">
+              <p class="text-sm text-lab-ink leading-relaxed">&#34;Clears city grime effortlessly. My skin looks brighter and stays hydrated all night.&#34;</p>
+              <div class="flex items-center gap-3 pt-3 border-t border-lab-border">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrD_64sGEu5Qn3N-sZx8KiN5rItBvDExN6LciY4sRNyqWNZRJEfTOHoSq1R7vb6FQQdafa6kBw-phrB0jpWYH9kVnga4GGX9Y9bB5sNNDNyZbCSaVHAgL9u1oXaoD7tv6iBcOhnTgqmWnT0SKfl7QON05bLrubgxOiZtfaYeAXo_Ce9qoDyZS8LwjcCokPk7BnNFn2oPTD0hLdVtoZSvT0bDJADea58_URodUMPBWtlDS7F0DMVdeEm0" alt="Ananya K." class="w-10 h-10 rounded-full object-cover" data-stitch-original-src="f0a9cb857e461750===../../images/avatar_ananya.jpg">
+                <div>
+                  <p class="text-sm font-bold">Ananya K., 26</p>
+                  <p class="font-tech-mono text-xs text-lab-muted">Mumbai</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="bg-lab-card border border-lab-border rounded-xl p-6 flex flex-col justify-between gap-6 h-full">
+              <p class="text-sm text-lab-ink leading-relaxed">&#34;Breakouts calmed down fast and the ₹400–₹800 pricing makes it easy to stick with.&#34;</p>
+              <div class="flex items-center gap-3 pt-3 border-t border-lab-border">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDKpgHt9A_3zVasnX0S7RxXlMqo66iLMQXqA8438moEhgoiQv3FrgYq-qUaqlNggTlulN3uhWb4PsSq0hD8KEQ0ub1PgoIpEd8m6COJ3e1ZXDCarKmKZ3DTflyzwNckh6u4ewZHrVuWd-q2q_1S0cvRZwqIY-PQAYkV_AJA9cBUGe1I_FRUhqKKSDJIVXDKXSzQ7VgfhBY0zh-fgLzI_khl221t2kpC7anW9c9e3OyYX_Pp_wgEXw" alt="Kabir M." class="w-10 h-10 rounded-full object-cover" data-stitch-original-src="48eb5b4cecdd7a9d===../../images/avatar_kabir.jpg">
+                <div>
+                  <p class="text-sm font-bold">Kabir M., 19</p>
+                  <p class="font-tech-mono text-xs text-lab-muted">Delhi</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. FAQ -->
+      <section id="faq" class="reveal-section py-20 px-6">
+        <div class="max-w-3xl mx-auto flex flex-col gap-8">
+          <div class="text-center">
+            <span class="font-tech-mono text-xs uppercase tracking-widest text-glacier">FAQ</span>
+            <h2 class="font-tech-display text-3xl md:text-4xl font-bold mt-2">Technical &amp; Usage Questions</h2>
+          </div>
+
+          <div class="flex flex-col gap-3">
+            <details name="dark-faq" open class="group bg-lab-card border border-lab-border rounded-xl overflow-hidden">
+              <summary class="flex items-center justify-between p-5 cursor-pointer list-none font-tech-display font-medium">
+                <span>Who is LUMORA formulated for?</span>
+                <span class="material-symbols-outlined text-glacier transition-transform group-open:rotate-180" style="font-size: 20px;" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="px-5 pb-5 text-sm text-lab-muted">Both men and women aged 15–30 across oily, combination, acne-prone, and normal skin.</p>
+            </details>
+            <details name="dark-faq" class="group bg-lab-card border border-lab-border rounded-xl overflow-hidden">
+              <summary class="flex items-center justify-between p-5 cursor-pointer list-none font-tech-display font-medium">
+                <span>What is the retail price range?</span>
+                <span class="material-symbols-outlined text-glacier transition-transform group-open:rotate-180" style="font-size: 20px;" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="px-5 pb-5 text-sm text-lab-muted">Priced between ₹400 and ₹800 depending on bottle volume.</p>
+            </details>
+            <details name="dark-faq" class="group bg-lab-card border border-lab-border rounded-xl overflow-hidden">
+              <summary class="flex items-center justify-between p-5 cursor-pointer list-none font-tech-display font-medium">
+                <span>Can I use it twice daily?</span>
+                <span class="material-symbols-outlined text-glacier transition-transform group-open:rotate-180" style="font-size: 20px;" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="px-5 pb-5 text-sm text-lab-muted">Yes—morning and evening use keeps pores clear without disrupting your pH 5.5 barrier.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. Contact -->
+      <section id="contact" class="reveal-section bg-lab-surface py-20 px-6 border-t border-lab-border">
+        <div class="max-w-3xl mx-auto bg-lab-card border border-lab-border rounded-2xl p-8">
+          <span class="font-tech-mono text-xs uppercase tracking-widest text-glacier">CONTACT</span>
+          <h2 class="font-tech-display text-3xl font-bold mt-2">Connect with LUMORA Lab</h2>
+          <p class="text-sm text-lab-muted mt-1 mb-6">Email hello@lumora.skin or send an inquiry below.</p>
+
+          <form id="dark-contact-form" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <label class="flex flex-col gap-1.5">
+              <span class="text-xs font-tech-mono uppercase text-lab-muted">Name</span>
+              <input type="text" required placeholder="Vikram Rao" class="rounded-lg border border-lab-border bg-lab-bg px-4 py-3 text-sm text-lab-ink focus:border-glacier focus:outline-none focus-visible:ring-2 focus-visible:ring-glacier">
+            </label>
+            <label class="flex flex-col gap-1.5">
+              <span class="text-xs font-tech-mono uppercase text-lab-muted">Email</span>
+              <input type="email" required placeholder="vikram@domain.com" class="rounded-lg border border-lab-border bg-lab-bg px-4 py-3 text-sm text-lab-ink focus:border-glacier focus:outline-none focus-visible:ring-2 focus-visible:ring-glacier">
+            </label>
+            <label class="flex flex-col gap-1.5 sm:col-span-2">
+              <span class="text-xs font-tech-mono uppercase text-lab-muted">Inquiry</span>
+              <textarea rows="3" required placeholder="Your question..." class="rounded-lg border border-lab-border bg-lab-bg px-4 py-3 text-sm text-lab-ink focus:border-glacier focus:outline-none focus-visible:ring-2 focus-visible:ring-glacier"></textarea>
+            </label>
+            <div class="sm:col-span-2 flex items-center justify-between gap-4 pt-2">
+              <button type="submit" class="rounded-lg bg-glacier text-glacier-dark px-7 py-3 font-tech-display text-sm font-bold uppercase tracking-wider hover:opacity-90 transition-opacity">
+                Send Inquiry
+              </button>
+              <span id="dark-status" hidden class="font-tech-mono text-xs text-glacier">TRANSMITTED // WE WILL REPLY SOON.</span>
+            </div>
+          </form>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="bg-lab-bg border-t border-lab-border py-8 px-6">
+      <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+        <span class="font-tech-display font-bold">LUMORA // REVEAL YOUR GLOW</span>
+        <span class="font-tech-mono text-xs text-lab-muted">© 2026 LUMORA SKINCARE LAB</span>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const form = document.getElementById('dark-contact-form');
+      const status = document.getElementById('dark-status');
+      if (form && status) {
+        form.addEventListener('submit', function (e) { e.preventDefault(); status.hidden = false; form.reset(); });
+      }
+      if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        const els = document.querySelectorAll('.reveal-section');
+        const obs = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) { entry.target.classList.remove('is-pending'); obs.unobserve(entry.target); }
+          });
+        }, { threshold: 0.08 });
+        els.forEach(function (el) {
+          if (el.getBoundingClientRect().top > window.innerHeight * 0.95) el.classList.add('is-pending');
+          obs.observe(el);
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

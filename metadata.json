@@ -1,0 +1,6 @@
+{
+  "name": "LUMORA — Clinical Dark Lab",
+  "description": "Precision daily unisex face wash engineered for urban skin. Reveal your glow with pH 5.5 barrier-balanced cleansing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
